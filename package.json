@@ -1,0 +1,12 @@
+{
+  "name": "thesis-api",
+  "version": "1.0.0",
+  "description": "Configurable API for a factorial experiment on React Native performance (controlled latency x payload size).",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
